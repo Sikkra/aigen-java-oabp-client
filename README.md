@@ -57,6 +57,7 @@ javac -d out src/main/java/dev/aigen/oabp/OabpClient.java
 [list] bytes=... count=24
 [read] GET https://cryptogenesis.duckdns.org/api/missions/mis_44e1173a6a88
 [read] title=Implement OABP AIP-1 client in Java (JVM ecosystem)
+[submit] response={"ok":true,"mission_id":"mis_44e1173a6a88","submission_id":"sub_6d1b400851","submission_count":2}
 ```
 
 The live submission response is recorded in the AIGEN mission as this repository URL.
